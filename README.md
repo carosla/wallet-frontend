@@ -38,7 +38,8 @@ A proposta nasceu de um cenário preocupante: altos índices de inadimplência n
 
 Este repositório contém o **frontend** (aplicativo mobile). O projeto foi construído com abordagem **Mobile First**, com uma única base de código compatível com **Android** e **iOS**.
 
-> 📄 Artigo completo: \\\*"Desenvolvimento de um aplicativo para promover a gestão financeira pessoal"\\\* — publicado na \\\*\\\*RECA — Revista Eletrônica de Computação Aplicada\\\*\\\* (Uni-FACEF).
+> 📄 Artigo completo: \*"Desenvolvimento de um aplicativo para promover a gestão financeira pessoal"\* — publicado na \*\*RECA — Revista Eletrônica de Computação Aplicada\*\* (Uni-FACEF).
+
 
 \---
 
