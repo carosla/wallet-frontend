@@ -215,31 +215,6 @@ erDiagram
 
 \---
 
-## 📂 Estrutura do projeto
-
-> ⚠️ Estrutura ilustrativa — ajuste conforme as pastas reais do seu repositório.
-
-```
-wallet-frontend/
-├── assets/              # Imagens, ícones e fontes
-├── docs/
-│   ├── images/     # Capturas de tela do app
-│   └── diagramas/       # Diagramas UML (casos de uso e classes)
-├── src/
-│   ├── components/      # Componentes reutilizáveis
-│   ├── screens/         # Telas (Login, Home, Transações, etc.)
-│   ├── routes/          # Configuração de rotas (<Routes />)
-│   ├── services/        # Comunicação com a API
-│   └── styles/
-│       └── theme.ts     # Tema global (cores e fontes)
-├── App.tsx              # Ponto de entrada da aplicação
-├── app.json
-├── package.json
-└── tsconfig.json
-```
-
-\---
-
 ## 🚀 Como executar
 
 ### Pré-requisitos
@@ -336,7 +311,7 @@ A aplicação foi avaliada por **15 usuários** que, após uma demonstração do
 |Eu utilizaria o Grow Finance com frequência|**4,6**|
 
 <p align="center">
-  <img src="docs/images/questionario.jpeg" width="650" alt="Resultados do questionário de validação">
+  <img src="docs/images/questionario.png" width="300" alt="Resultados do questionário de validação">
 </p>
 
 Os resultados indicam **ampla aceitação** do aplicativo e fornecem subsídios para melhorias futuras.
