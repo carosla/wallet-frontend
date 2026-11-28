@@ -81,37 +81,37 @@ Este repositório contém o **frontend** (aplicativo mobile). O projeto foi cons
 
 |Cadastro|Login|
 |:-:|:-:|
-|<img src="docs/screenshots/cadastro.jpeg" width="250" alt="Tela de cadastro">|<img src="docs/screenshots/login.jpeg" width="250" alt="Tela de login">|
+|<img src="docs/images/cadastro.jpeg" width="250" alt="Tela de cadastro">|<img src="docs/images/login.jpeg" width="250" alt="Tela de login">|
 
 ### Painel e transações
 
 |Home|Minhas Transações|
 |:-:|:-:|
-|<img src="docs/screenshots/home.jpeg" width="250" alt="Tela Home">|<img src="docs/screenshots/transacoes.jpeg" width="250" alt="Tela Minhas Transações">|
+|<img src="docs/images/home.jpeg" width="250" alt="Tela Home">|<img src="docs/images/transacoes.jpeg" width="250" alt="Tela Minhas Transações">|
 
 ### Gráficos e relatórios
 
 |Visualização Gráfica|Relatório Financeiro|
 |:-:|:-:|
-|<img src="docs/screenshots/graficos.jpeg" width="250" alt="Tela de gráficos">|<img src="docs/screenshots/relatorio.jpeg" width="400" alt="Relatório financeiro">|
+|<img src="docs/images/graficos.jpeg" width="250" alt="Tela de gráficos">|<img src="docs/images/relatorio.jpeg" width="400" alt="Relatório financeiro">|
 
 ### Categorias
 
 |Cadastrar Categoria|Minhas Categorias|
 |:-:|:-:|
-|<img src="docs/screenshots/categoria-cadastrar.jpeg" width="250" alt="Cadastrar categoria">|<img src="docs/screenshots/categorias.jpeg" width="250" alt="Minhas categorias">|
+|<img src="docs/images/categoria-cadastrar.jpeg" width="250" alt="Cadastrar categoria">|<img src="docs/images/categorias.jpeg" width="250" alt="Minhas categorias">|
 
 ### Recebimentos e pagamentos
 
 |Recebimentos|Pagamentos|
 |:-:|:-:|
-|<img src="docs/screenshots/recebimentos.jpeg" width="250" alt="Tela de recebimentos">|<img src="docs/screenshots/pagamentos.jpeg" width="250" alt="Tela de pagamentos">|
+|<img src="docs/images/recebimentos.jpeg" width="250" alt="Tela de recebimentos">|<img src="docs/images/pagamentos.jpeg" width="250" alt="Tela de pagamentos">|
 
 ### Perfil e configurações
 
 |Configurações|Perfil|Edição de Perfil|
 |:-:|:-:|:-:|
-|<img src="docs/screenshots/configuracoes.jpeg" width="220" alt="Configurações">|<img src="docs/screenshots/perfil.jpeg" width="220" alt="Perfil">|<img src="docs/screenshots/perfil-edicao.jpeg" width="220" alt="Edição de perfil">|
+|<img src="docs/images/configuracoes.jpeg" width="220" alt="Configurações">|<img src="docs/images/perfil.jpeg" width="220" alt="Perfil">|<img src="docs/images/perfil-edicao.jpeg" width="220" alt="Edição de perfil">|
 
 \---
 
@@ -222,7 +222,7 @@ erDiagram
 wallet-frontend/
 ├── assets/              # Imagens, ícones e fontes
 ├── docs/
-│   ├── screenshots/     # Capturas de tela do app
+│   ├── images/     # Capturas de tela do app
 │   └── diagramas/       # Diagramas UML (casos de uso e classes)
 ├── src/
 │   ├── components/      # Componentes reutilizáveis
@@ -335,7 +335,7 @@ A aplicação foi avaliada por **15 usuários** que, após uma demonstração do
 |Eu utilizaria o Grow Finance com frequência|**4,6**|
 
 <p align="center">
-  <img src="docs/screenshots/questionario.jpeg" width="650" alt="Resultados do questionário de validação">
+  <img src="docs/images/questionario.jpeg" width="650" alt="Resultados do questionário de validação">
 </p>
 
 Os resultados indicam **ampla aceitação** do aplicativo e fornecem subsídios para melhorias futuras.
