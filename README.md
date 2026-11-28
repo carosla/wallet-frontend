@@ -161,13 +161,13 @@ Foram modelados **13 casos de uso**, entre principais e complementares (`<<inclu
 |UC012|Alterar perfil|Permite modificar dados pessoais do usuário|
 
 <p align="center">
-  <img src="docs/diagramas/casos-de-uso.jpeg" width="650" alt="Diagrama de casos de uso">
+  <img src="docs/diagramas/casos-de-uso.png" width="650" alt="Diagrama de casos de uso">
 </p>
 
 ### Modelo de dados
 
 <p align="center">
-  <img src="docs/diagramas/diagrama-de-classes.jpeg" width="750" alt="Diagrama de classes UML">
+  <img src="docs/diagramas/diagrama-de-classes.png" width="750" alt="Diagrama de classes UML">
 </p>
 
 ```mermaid
@@ -176,41 +176,42 @@ erDiagram
     USUARIOS ||--o{ CATEGORIA : cria
     USUARIOS ||--o{ TRANSACOES : realiza
     CATEGORIA ||--o{ TRANSACOES : classifica
-    TIPO\\\_TRANSACAO ||--o{ TRANSACOES : define
+    TIPO\_TRANSACAO ||--o{ TRANSACOES : define
 
     USUARIOS {
-        number usuario\\\_ID PK
+        number usuario\_ID PK
         string email
         string login
         string senha
-        date dt\\\_Criacao
+        date dt\_Criacao
         boolean admin
     }
     PERFIL {
-        number perfil\\\_ID PK
-        number usuario\\\_ID FK
-        image foto\\\_perfil
+        number perfil\_ID PK
+        number usuario\_ID FK
+        image foto\_perfil
         string descricao
     }
     CATEGORIA {
-        number categoria\\\_ID PK
+        number categoria\_ID PK
         string categoria
-        number usuario\\\_id FK
+        number usuario\_id FK
     }
-    TIPO\\\_TRANSACAO {
-        number tipo\\\_transacao\\\_ID PK
+    TIPO\_TRANSACAO {
+        number tipo\_transacao\_ID PK
         string transacao
     }
     TRANSACOES {
-        number transacao\\\_ID PK
-        number categoria\\\_ID FK
-        number usuario\\\_ID FK
-        number tipo\\\_transacao\\\_ID FK
+        number transacao\_ID PK
+        number categoria\_ID FK
+        number usuario\_ID FK
+        number tipo\_transacao\_ID FK
         string descricao
         date data
         number valor
     }
 ```
+
 
 \---
 
