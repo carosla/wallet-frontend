@@ -161,13 +161,13 @@ Foram modelados **13 casos de uso**, entre principais e complementares (`<<inclu
 |UC012|Alterar perfil|Permite modificar dados pessoais do usuário|
 
 <p align="center">
-  <img src="docs/diagramas/casos-de-uso.png" width="650" alt="Diagrama de casos de uso">
+  <img src="docs/images/casos-de-uso.png" width="650" alt="Diagrama de casos de uso">
 </p>
 
 ### Modelo de dados
 
 <p align="center">
-  <img src="docs/diagramas/diagrama-de-classes.png" width="750" alt="Diagrama de classes UML">
+  <img src="docs/images/diagrama-de-classes.png" width="750" alt="Diagrama de classes UML">
 </p>
 
 ```mermaid
