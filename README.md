@@ -161,13 +161,13 @@ Foram modelados **13 casos de uso**, entre principais e complementares (`<<inclu
 |UC012|Alterar perfil|Permite modificar dados pessoais do usuário|
 
 <p align="center">
-  <img src="docs/images/casos-de-uso.png" width="650" alt="Diagrama de casos de uso">
+  <img src="docs/images/casos-de-uso.png" width="350" alt="Diagrama de casos de uso">
 </p>
 
 ### Modelo de dados
 
 <p align="center">
-  <img src="docs/images/diagrama-de-classes.png" width="750" alt="Diagrama de classes UML">
+  <img src="docs/images/diagrama-de-classes.png" width="350" alt="Diagrama de classes UML">
 </p>
 
 ```mermaid
@@ -176,36 +176,36 @@ erDiagram
     USUARIOS ||--o{ CATEGORIA : cria
     USUARIOS ||--o{ TRANSACOES : realiza
     CATEGORIA ||--o{ TRANSACOES : classifica
-    TIPO\_TRANSACAO ||--o{ TRANSACOES : define
-
+    TIPO_TRANSACAO ||--o{ TRANSACOES : define
+ 
     USUARIOS {
-        number usuario\_ID PK
+        number usuario_ID PK
         string email
         string login
         string senha
-        date dt\_Criacao
+        date dt_Criacao
         boolean admin
     }
     PERFIL {
-        number perfil\_ID PK
-        number usuario\_ID FK
-        image foto\_perfil
+        number perfil_ID PK
+        number usuario_ID FK
+        image foto_perfil
         string descricao
     }
     CATEGORIA {
-        number categoria\_ID PK
+        number categoria_ID PK
         string categoria
-        number usuario\_id FK
+        number usuario_id FK
     }
-    TIPO\_TRANSACAO {
-        number tipo\_transacao\_ID PK
+    TIPO_TRANSACAO {
+        number tipo_transacao_ID PK
         string transacao
     }
     TRANSACOES {
-        number transacao\_ID PK
-        number categoria\_ID FK
-        number usuario\_ID FK
-        number tipo\_transacao\_ID FK
+        number transacao_ID PK
+        number categoria_ID FK
+        number usuario_ID FK
+        number tipo_transacao_ID FK
         string descricao
         date data
         number valor
